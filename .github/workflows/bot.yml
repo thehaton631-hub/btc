@@ -1,1 +1,24 @@
 
+name: Bot simulación BTC
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Ejecutar bot (simulación)
+        run: node bot/bot.mjs
+      - name: Guardar resultados
+        run: |
+          git config user.name "btc-sim-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add bot/state.json bot/report.md
+          git diff --cached --quiet || (git commit -m "Actualiza simulación" && git push)
