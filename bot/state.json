@@ -1,1 +1,8 @@
-{ "bal": 100, "start": 100, "pos": null, "trades": [], "lastBar": 0, "cool": 0 }
+{
+  "bal": 100,
+  "start": 100,
+  "pos": null,
+  "trades": [],
+  "lastBar": 1796334300000,
+  "cool": 0
+}
