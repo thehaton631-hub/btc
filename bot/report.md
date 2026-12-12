@@ -1,14 +1,15 @@
 # Bot de simulación (papel)
 
-Actualizado: 2026-12-12T13:06:35.016Z · Precio BTC-USD: $47730.60
+Actualizado: 2026-12-12T14:37:10.526Z · Precio BTC-USD: $48128.20
 Tendencia 4h: bajista
-Saldo simulado: $98.01 (inicio $100.00) · Resultado: -1.99 USD
-Operaciones cerradas: 2 · Acierto: 0%
-Posición: CORTO desde $47394.64
+Saldo simulado: $97.03 (inicio $100.00) · Resultado: -2.97 USD
+Operaciones cerradas: 3 · Acierto: 0%
+Posición: ninguna
 
 ## Últimas operaciones
 | Hora UTC | Tipo | Lado | Precio | PnL | Motivo |
 |---|---|---|---|---|---|
+| 2026-12-12T14:15 | CIERRE | CORTO | 47868.59 | -0.98 | Stop-loss |
 | 2026-12-12T02:15 | ENTRADA | CORTO | 47394.64 |  | 4h bajista (precio bajo EMA200, ADX>20) · RSI 15m sobrecompra girando abajo |
 | 2026-12-09T14:15 | CIERRE | CORTO | 49043.30 | -0.99 | Stop-loss |
 | 2026-12-09T10:30 | ENTRADA | CORTO | 48557.72 |  | 4h bajista (precio bajo EMA200, ADX>20) · RSI 15m sobrecompra girando abajo |
