@@ -1,19 +1,17 @@
 {
-  "bal": 96.059601,
+  "bal": 95.09900499,
   "start": 100,
-  "pos": {
-    "side": -1,
-    "entry": 43855.58,
-    "sl": 44294.135800000004,
-    "tp": 42978.4684,
-    "notional": 96.059601,
-    "openT": 1797461100000,
-    "razon": [
-      "4h bajista (precio bajo EMA200, ADX>20)",
-      "RSI 15m sobrecompra girando abajo"
-    ]
-  },
+  "pos": null,
   "trades": [
+    {
+      "tipo": "CIERRE",
+      "lado": "CORTO",
+      "precio": 44294.135800000004,
+      "pnl": -0.960596010000004,
+      "motivo": "Stop-loss",
+      "t": 1797467400000,
+      "bal": 95.09900499
+    },
     {
       "tipo": "ENTRADA",
       "lado": "CORTO",
@@ -96,6 +94,6 @@
       "bal": 100
     }
   ],
-  "lastBar": 1797463800000,
-  "cool": 0
+  "lastBar": 1797467400000,
+  "cool": 3
 }
