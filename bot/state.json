@@ -1,8 +1,28 @@
 {
   "bal": 94.1480149401,
   "start": 100,
-  "pos": null,
+  "pos": {
+    "side": 1,
+    "entry": 49059.03,
+    "sl": 48568.439699999995,
+    "tp": 50040.2106,
+    "notional": 94.1480149401,
+    "openT": 1798741800000,
+    "razon": [
+      "4h alcista (precio sobre EMA200, ADX>20)",
+      "RSI 15m sobreventa girando arriba"
+    ]
+  },
   "trades": [
+    {
+      "tipo": "ENTRADA",
+      "lado": "LARGO",
+      "precio": 49059.03,
+      "pnl": null,
+      "motivo": "4h alcista (precio sobre EMA200, ADX>20) · RSI 15m sobreventa girando arriba",
+      "t": 1798741800000,
+      "bal": 94.1480149401
+    },
     {
       "tipo": "CIERRE",
       "lado": "CORTO",
@@ -112,6 +132,6 @@
       "bal": 100
     }
   ],
-  "lastBar": 1798739100000,
+  "lastBar": 1798741800000,
   "cool": 0
 }
