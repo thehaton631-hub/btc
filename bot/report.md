@@ -1,7 +1,7 @@
 # Bot de simulación (papel)
 
-Actualizado: 2026-12-31T12:27:15.403Z · Precio BTC-USD: $50938.71
-Tendencia 4h: alcista
+Actualizado: 2026-12-31T13:33:52.728Z · Precio BTC-USD: $50818.43
+Tendencia 4h: sin señal
 Saldo simulado: $94.15 (inicio $100.00) · Resultado: -5.85 USD
 Operaciones cerradas: 6 · Acierto: 0%
 Posición: ninguna
